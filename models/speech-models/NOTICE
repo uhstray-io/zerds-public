@@ -1,0 +1,45 @@
+Speech models for Zerds (ONNX, int8)
+====================================
+
+NVIDIA Parakeet TDT 0.6B v2
+  File:           sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2
+  Original model: https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2
+  Copyright:      NVIDIA Corporation
+  License:        Creative Commons Attribution 4.0 International (CC BY 4.0),
+                  https://creativecommons.org/licenses/by/4.0/
+                  See LICENSE-CC-BY-4.0.
+  Changes:        converted to ONNX and quantised to int8 by the sherpa-onnx
+                  project. This copy is that project's archive of 2026-12-25,
+                  byte for byte.
+
+NVIDIA Parakeet TDT 0.6B v3
+  File:           sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2
+  Original model: https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+  Copyright:      NVIDIA Corporation
+  License:        Creative Commons Attribution 4.0 International (CC BY 4.0),
+                  https://creativecommons.org/licenses/by/4.0/
+                  See LICENSE-CC-BY-4.0.
+  Changes:        converted to ONNX and quantised to int8 by the sherpa-onnx
+                  project. This copy is that project's archive of 2026-12-25,
+                  byte for byte.
+
+Kokoro-82M v1.0
+  File:           kokoro-int8-multi-lang-v1_0.tar.bz2
+  Original model: https://huggingface.co/hexgrad/Kokoro-82M
+  License:        Apache License, Version 2.0. See LICENSE-APACHE-2.0.
+  Lexicons:       generated from misaki, https://github.com/hexgrad/misaki,
+                  Apache License, Version 2.0.
+  Changes:        converted to ONNX and quantised to int8 by the sherpa-onnx
+                  project. Uhstray repacked that project's archive of
+                  2026-12-26 with only these files, each byte for byte the
+                  same: LICENSE, README.md, lexicon-gb-en.txt,
+                  lexicon-us-en.txt, model.int8.onnx, tokens.txt and
+                  voices.bin. The espeak-ng data, the Chinese files and the
+                  other files of the original archive are left out.
+
+The ONNX exports are by the sherpa-onnx project,
+https://github.com/k2-fsa/sherpa-onnx, whose code is Apache-2.0.
+
+The names and links above are kept as the notice of origin. These copies are
+not affiliated with, sponsored by, or endorsed by NVIDIA, hexgrad or the
+sherpa-onnx project.
